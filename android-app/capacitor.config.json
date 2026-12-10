@@ -1,0 +1,13 @@
+{
+  "appId": "hr.evidencija.radnovrijeme",
+  "appName": "Radno vrijeme",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#e9eaec"
+  },
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}
